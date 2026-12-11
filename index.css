@@ -137,6 +137,62 @@ header p {
     gap: 9px;
 }
 
+
+/* Scientific Buttons */
+
+.scientific-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+    margin-bottom: 12px;
+}
+
+.scientific-buttons button {
+    min-width: 0;
+    height: 53px;
+    border-radius: 11px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .2s ease;
+}
+
+.scientific-buttons button:hover {
+    transform: translateY(-2px);
+}
+
+/* Numeric Keypad */
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.buttons button {
+    height: 53px;
+    min-width: 0;
+    border-radius: 11px;
+}
+
+.buttons .zero {
+    grid-column: span 1;
+}
+
+/* Small Screens */
+
+@media (max-width: 400px) {
+    .scientific-buttons,
+    .buttons {
+        gap: 6px;
+    }
+
+    .scientific-buttons button,
+    .buttons button {
+        height: 47px;
+    }
+}
+
 .buttons button {
     min-width: 0;
     height: 53px;
