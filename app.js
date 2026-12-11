@@ -425,7 +425,7 @@ function memoryAction(action) {
         resultDisplay.textContent = "Error";
     }
 }
-document.querySelectorAll(".buttons button").forEach(button => {
+document.querySelectorAll(".buttons button, .scientific-buttons button").forEach(button => {
 
     button.addEventListener("click", () => {
 
