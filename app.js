@@ -184,7 +184,7 @@ function calculate(input) {
         const validFunctions = [
             "sin", "cos", "tan",
             "asin", "acos", "atan",
-            "log", "ln", "sqrt", "abs"
+            "log", "ln", "sqrt", "abs" ,"recip", "cbrt"
         ];
 
         if (validFunctions.includes(name)) {
@@ -257,6 +257,15 @@ function applyFunction(name, value) {
 
         case "abs":
             return Math.abs(value);
+
+        case "recip":
+    if (value === 0) {
+        throw new Error("Cannot divide by zero");
+    }
+    return 1 / value;
+
+case "cbrt":
+    return Math.cbrt(value);
 
         default:
             throw new Error("Unknown function");
