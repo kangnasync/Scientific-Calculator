@@ -217,6 +217,8 @@ function calculate(input) {
 
     return answer;
 }
+
+
 function applyFunction(name, value) {
 
     const radians = angleMode === "DEG"
@@ -258,14 +260,16 @@ function applyFunction(name, value) {
         case "abs":
             return Math.abs(value);
 
+        // Reciprocal: 1/x
         case "recip":
-    if (value === 0) {
-        throw new Error("Cannot divide by zero");
-    }
-    return 1 / value;
+            if (value === 0) {
+                throw new Error("Cannot divide by zero");
+            }
+            return 1 / value;
 
-case "cbrt":
-    return Math.cbrt(value);
+        // Cube root: ∛x
+        case "cbrt":
+            return Math.cbrt(value);
 
         default:
             throw new Error("Unknown function");
