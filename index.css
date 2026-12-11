@@ -402,3 +402,72 @@ body.light footer {
         font-size: 27px;
     }
 }
+ 
+
+/* =================================
+   SCIENTIFIC BUTTON STYLING
+================================= */
+
+.scientific-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+    margin-bottom: 14px;
+}
+
+.scientific-buttons button {
+    height: 53px;
+    min-width: 0;
+
+    background: #25213b;
+    color: #c0a5ff;
+
+    border: 1px solid #3b315b;
+    border-radius: 13px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.scientific-buttons button:hover {
+    background: #352b50;
+    border-color: #8964d8;
+    color: #ffffff;
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.15);
+}
+
+.scientific-buttons button:active {
+    transform: scale(0.96);
+}
+
+/* Light Theme */
+
+body.light .scientific-buttons button {
+    background: #eee8ff;
+    color: #7042ca;
+    border-color: #ded0ff;
+}
+
+body.light .scientific-buttons button:hover {
+    background: #e0d3ff;
+    color: #5425a8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 400px) {
+    .scientific-buttons {
+        gap: 6px;
+    }
+
+    .scientific-buttons button {
+        height: 47px;
+        font-size: 12px;
+    }
+}
