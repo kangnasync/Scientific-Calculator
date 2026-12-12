@@ -517,7 +517,8 @@ body.light .scientific-buttons button:hover {
     padding: 12px 22px;
     border-radius: 14px;
 
-    background: var(--button-bg);
+    /*background: var(--button-bg);*/
+    background: linear-gradient(135deg, #8b5cf6, #6d45d8);
     color: var(--button-text);
 
     text-decoration: none;
@@ -560,9 +561,6 @@ font-size:1.15rem;
 cursor:pointer;
 width:100%;
 }
-
-/* Prevent calculator grid overflow */
-
 .calculator {
     width: 100%;
     min-width: 0;
