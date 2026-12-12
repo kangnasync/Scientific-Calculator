@@ -459,6 +459,79 @@ body.light .scientific-buttons button:hover {
     color: #5425a8;
 }
 
+.feedback-section {
+    width: 100%;
+    text-align: center;
+    margin-top: 25px;
+    padding-bottom: 30px;
+    color: var(--display-color);
+}
+
+.feedback-section h3 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    color: var(--display-color);
+}
+
+.feedback-section p {
+    margin: 0 0 15px;
+    font-size: 16px;
+    color: var(--display-color);
+    opacity: 0.65;
+}
+
+.feedback-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 22px;
+    border-radius: 14px;
+
+    background: var(--button-bg);
+    color: var(--button-text);
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+    transition: all 0.25s ease;
+}
+
+.feedback-button:hover {
+    transform: translateY(-2px);
+}
+
+.feedback-button:active {
+    transform: scale(0.97);
+}
+
+form{
+    margin:2rem 0 1rem 0;
+}
+form select,button,input{
+width: 100px;
+border:none;
+outline:none;
+border-radius:0.75rem;
+}
+form input{
+    border:1px solid lightgray;
+    font-size:1rem;
+    height: 3rem;
+    padding-left: 0.5rem;
+}
+form button{
+height: 3rem;
+background-color:#af4d98;
+color:#fff;
+font-size:1.15rem;
+cursor:pointer;
+width:100%;
+}
+
 /* Responsive Design */
 
 @media (max-width: 400px) {
