@@ -424,12 +424,6 @@ body.light footer {
         font-size: 27px;
     }
 }
- 
-
-/* =================================
-   SCIENTIFIC BUTTON STYLING
-================================= */
-
 .scientific-buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -565,4 +559,25 @@ color:#fff;
 font-size:1.15rem;
 cursor:pointer;
 width:100%;
+}
+
+/* Prevent calculator grid overflow */
+
+.calculator {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.scientific-buttons,
+.buttons {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.scientific-buttons button,
+.buttons button {
+    min-width: 0;
+    box-sizing: border-box;
 }
