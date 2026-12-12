@@ -116,6 +116,28 @@ header p {
 
 .memory-row {
     display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: 100%;
+    min-width: 0;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.memory-row button {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    background: #202438;
+    color: #aaa5c4;
+    border: none;
+    padding: 10px 2px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+/*.memory-row {
+    display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 8px;
     margin-bottom: 15px;
@@ -129,7 +151,7 @@ header p {
     border-radius: 8px;
     cursor: pointer;
     font-size: 11px;
-}
+}*/
 
 .buttons {
     display: grid;
