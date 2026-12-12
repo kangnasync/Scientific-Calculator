@@ -266,6 +266,7 @@ header p {
 
 .buttons .zero {
     grid-column: span 2;
+    width:100%;
 }
 
 .history-section {
