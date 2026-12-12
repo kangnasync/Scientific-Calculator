@@ -459,6 +459,19 @@ body.light .scientific-buttons button:hover {
     color: #5425a8;
 }
 
+/* Responsive Design */
+
+@media (max-width: 400px) {
+    .scientific-buttons {
+        gap: 6px;
+    }
+
+    .scientific-buttons button {
+        height: 47px;
+        font-size: 12px;
+    }
+}
+
 .feedback-section {
     width: 100%;
     text-align: center;
@@ -518,7 +531,7 @@ outline:none;
 border-radius:0.75rem;
 }
 form input{
-    border:1px solid lightgray;
+    border:1px solid rgb(189, 94, 94);
     font-size:1rem;
     height: 3rem;
     padding-left: 0.5rem;
@@ -530,17 +543,4 @@ color:#fff;
 font-size:1.15rem;
 cursor:pointer;
 width:100%;
-}
-
-/* Responsive Design */
-
-@media (max-width: 400px) {
-    .scientific-buttons {
-        gap: 6px;
-    }
-
-    .scientific-buttons button {
-        height: 47px;
-        font-size: 12px;
-    }
 }
