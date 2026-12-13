@@ -42,7 +42,10 @@ Technologies Used:
 - Local Storage – Saving calculation history
 
 Screenshots:
-
+![Scientific Calculator screenshot](Screenshots/Screenshot.png)
+![Scientific Calculator screenshot](Screenshots/Screenshot1.png)
+![Scientific Calculator screenshot](Screenshots/Screenshot2.png)
+![Scientific Calculator screenshot](Screenshots/Screenshot3.png)
 
 Project Structure:
 
