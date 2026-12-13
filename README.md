@@ -41,6 +41,9 @@ Technologies Used:
 - JavaScript – Mathematical operations and calculator functionality
 - Local Storage – Saving calculation history
 
+Screenshots:
+
+
 Project Structure:
 
 Scientific-Calculator/
