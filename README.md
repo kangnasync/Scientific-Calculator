@@ -2,19 +2,19 @@ Scientific Calculator
 
 A modern, responsive scientific calculator built using HTML, CSS, and JavaScript. Designed with a clean interface, smooth interactions, and a range of mathematical operations to provide a convenient calculation experience.
 
-Live Demo
+Live Demo:
 
 [Open Scientific Calculator](https://kangnasync.github.io/Scientific-Calculator/)
 
-Features
+Features:
 
-Basic Calculations
+Basic Calculations:
 - Addition, subtraction, multiplication, and division
 - Percentage calculations
 - Positive and negative number conversion
 - Parentheses support
 
-Scientific Operations
+Scientific Operations:
 - Trigonometric functions: sin, cos, tan
 - Inverse trigonometric functions
 - Logarithmic functions: log and ln
@@ -25,7 +25,7 @@ Scientific Operations
 - Absolute value
 - Mathematical constants: π and e
 
-Additional Features
+Additional Features:
 - DEG and RAD angle modes
 - Memory functions (MC, MR, M+, M-)
 - Calculation history
@@ -34,14 +34,14 @@ Additional Features
 - Responsive user interface
 - Local storage for calculation history
 
-Technologies Used
+Technologies Used:
 
-- **HTML5** – Structure and layout
-- **CSS3** – Styling, animations, and responsive design
-- **JavaScript** – Mathematical operations and calculator functionality
-- **Local Storage** – Saving calculation history
+- HTML – Structure and layout
+- CSS – Styling, animations, and responsive design
+- JavaScript – Mathematical operations and calculator functionality
+- Local Storage – Saving calculation history
 
-Project Structure
+Project Structure:
 
 Scientific-Calculator/
 │
@@ -49,7 +49,7 @@ Scientific-Calculator/
 ├── index.css
 └── app.js
 
-Getting Started
+Getting Started:
 
 Follow these steps to run the project locally.
 
@@ -63,7 +63,7 @@ cd Scientific-Calculator
 
 3. Open `index.html` in your browser or use the Live Server extension in VS Code.
 
-Future Improvements
+Future Improvements:
 
 - Advanced mathematical functions
 - Improved expression handling
@@ -71,7 +71,6 @@ Future Improvements
 - Additional customization options
 
 Author
-
 Kangna Gupta
 
 GitHub: [@kangnasync](https://github.com/kangnasync)
